@@ -61,7 +61,7 @@ Ahora que ya tenemos el XAMPP vamos a la pagina del Wordpress.org/download para 
 </p>
 
 <p align="center">
-<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP9.PNG">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP18.PNG">
 </p>
 
 <p align="center">
