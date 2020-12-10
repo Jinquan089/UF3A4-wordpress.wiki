@@ -1,3 +1,0 @@
-Manual del WordPress Local
-
-
