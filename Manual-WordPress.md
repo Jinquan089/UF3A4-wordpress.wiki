@@ -17,7 +17,7 @@
   * Tiene casi todos los idiomas en el uso del wordpress local
 
 <p align="left">
-<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP20.PNG">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP21.PNG">
 </p>
 
 <H3> 3. Versiones </H3>
