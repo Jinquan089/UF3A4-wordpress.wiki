@@ -16,6 +16,21 @@
 * WordPress
   * Tiene casi todos los idiomas en el uso del wordpress local
 
+<p align="left">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP20.PNG">
+</p>
+
+<H3> 3. Versiones </H3>
+
+* PHP 7.4.13
+* Apache 2.4.46
+* MySQL 7.4.13
+* Bzip2 1.0.8
+* ZLib 1.2.11
+* libxml 2.9.10
+* FreeType 2.9.1
+
+<H3> 4. Manual </H3>
 
 <p align="center">
 Tienes que ir a la página de apachefriend para descargar el instalador del XAMPP
