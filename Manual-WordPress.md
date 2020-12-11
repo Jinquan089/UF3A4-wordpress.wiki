@@ -72,25 +72,19 @@ Una vez que tengamos descargado la carpeta zip de wordpress lo descomprimimos y 
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP8.PNG">
 </p>
 
-<p align="center">
 Aquí puedes entrar poniendo localhost en la navegador (teniendo el APACHE y MySQL Activado del XAMPP) y en la parte derecha superior tienes un botón que se llama phpMyAdmin, cuando entres en la parte izquierda tendrás una tabla y le das a nou para crear base de datos nuevo con el nombre que quisieras.
-</p>
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP19.PNG">
 </p>
 
-<p align="center">
 Una vez que tengas la base de datos de wordpress venimos a mirar el usuario, puedes utilizar el usuario root (no tiene contraseña) o puedes crear uno nuevo y darle permisos necesarios.
-</p>
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP10.PNG">
 </p>
 
-<p align="center">
 Una vez tengamos el usuario y la base de datos creado, copiamos la carpeta WordPress (descomprimido) que habíamos descargado anteriormente y vamos al disco donde tienes descargado el XAMPP, entras a la carpeta htdocs y dejamos la carpeta en este sitio.
-</p>
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP12.PNG">
@@ -100,16 +94,20 @@ Una vez tengamos el usuario y la base de datos creado, copiamos la carpeta WordP
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP13.PNG">
 </p>
 
-<p align="center">
-Cuando tengas lo de anterior entras a navegador y pones "localhost/wordpress/" al entrar te saldrás una pagina donde tienes que elegir una idioma que te convenga 
-</p>
+Cuando tengas lo de anterior entras a navegador y pones "localhost/wordpress/" al entrar te saldrás una pagina donde tienes que elegir una idioma que te convenga y en la siguiente tendrás que rellenar el usuario y el nombre que habías puesto del base de datos y si tiene contraseña pones la contraseña.
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP14.PNG">
 </p>
 
+En esta parte vas a crear una cuenta de wordpress (es importante recordar la contraseña porque si lo olvidas lo tendrás que crear de nuevo).
+
 <p align="center">
-<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP15.PNG">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP15.PNG" width="50%" heigth="50%">
+</p>
+
+<p align="center">
+Cuando tengas la contraseña y el usuario, ya puedes iniciar sesión.
 </p>
 
 <p align="center">
