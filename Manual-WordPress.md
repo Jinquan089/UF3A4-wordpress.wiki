@@ -1,5 +1,22 @@
 <H1 align="center"> Manual Wordpress Local </H1>
 
+<H3> 1. Requerimientos necesarios para tener el XAMPP </H3>
+
+* Requerimientos del SoftWare
+
+   *  MySQL 5.0.41
+   *  PHP 5.2.2
+   *  phpMyAdmin 2.10.1
+ 
+<H3> 2. Lenguaje Oficiales </H3>
+
+* XAMPP
+  * Inglés
+  * Alemán
+* WordPress
+  * Tiene casi todos los idiomas en el uso del wordpress local
+
+
 <p align="center">
 Tienes que ir a la página de apachefriend para descargar el instalador del XAMPP
 </p>
