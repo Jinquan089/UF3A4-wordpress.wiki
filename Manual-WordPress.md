@@ -33,7 +33,7 @@
 <H3> 4. Manual </H3>
 
 <p align="center">
-Tienes que ir a la página de apachefriend para descargar el instalador del XAMPP
+<font color="blue"> Tienes que ir a la página de apachefriend para descargar el instalador de XAMPP </font>
 </p>
 
 <p align="center">
