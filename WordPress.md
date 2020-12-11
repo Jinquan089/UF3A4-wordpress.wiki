@@ -5,7 +5,7 @@ Tienes que ir a la página de apachefriend para descargar el instalador del XAMP
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Jinquan089/WordPress-Manual/e4be8a0d9f9cdb513a48a7fbbf3113735aa9db1e/XAMPP.png">
+<img src="https://raw.githubusercontent.com/Jinquan089/WordPress-Manual/e4be8a0d9f9cdb513a48a7fbbf3113735aa9db1e/XAMPP.png" width="50%" heigth="50%">
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ En este paso seleccione el idioma que más te conviene, solo esta el inglés y e
 </p>
 
 <p align="center">
-En este casilla se recomienda poner tick por si quieres usar otros complementos de bitnami
+<type="text"> En este casilla se recomienda poner tick por si quieres usar otros complementos de bitnami
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ Ahora que ya tenemos el XAMPP vamos a la pagina del Wordpress.org/download para 
 </p>
 
 <p align="center">
-<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP18.PNG">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP18.PNG" width="50%" heigth="50%">
 </p>
 
 <p align="center">
@@ -73,5 +73,33 @@ Una vez que tengamos descargado la carpeta zip de wordpress lo descomprimimos y 
 </p>
 
 <p align="center">
+Una vez que tengamos descargado la carpeta zip de wordpress lo descomprimimos y copiamos la carpeta
+</p>
+
+<p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP10.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP11.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP12.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP13.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP14.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP15.PNG">
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP16.PNG">
 </p>
