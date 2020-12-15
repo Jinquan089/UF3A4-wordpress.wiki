@@ -1,6 +1,8 @@
 <H1 align="center"> Manual Wordpress Local </H1>
 
-<H3> 1. Requerimientos necesarios para tener el XAMPP </H3>
+<p align="center">
+<H3> Requerimientos necesarios para tener el XAMPP </H3>
+</p>
 
 * Requerimientos del SoftWare
 
@@ -8,7 +10,9 @@
    *  PHP 5.2.2
    *  phpMyAdmin 2.10.1
  
-<H3> 2. Lenguaje Oficiales </H3>
+<p align="center">
+<H3> Lenguaje Oficiales </H3>
+</p>
 
 * XAMPP
   * Inglés
@@ -20,7 +24,9 @@
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP21.PNG">
 </p>
 
-<H3> 3. Versiones </H3>
+<p align="center">
+<H3> Versiones </H3>
+</p>
 
 * PHP 7.4.13
 * Apache 2.4.46
@@ -30,7 +36,9 @@
 * libxml 2.9.10
 * FreeType 2.9.1
 
-<H3> 4. Manual </H3>
+<p align="center">
+<H3> Manual </H3>
+</p>
 
 <p align="center">
 Tienes que ir a la página de apachefriend para descargar el instalador de XAMPP
