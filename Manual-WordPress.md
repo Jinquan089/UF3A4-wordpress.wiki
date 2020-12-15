@@ -168,9 +168,7 @@ Front end: Es la página que ven los usuarios al entrar en la página web.
 
 Base de Datos de una aplicación: Esto es donde se almacena todo lo de aplicación (Usuarios, archivos, etc). En caso de WordPress almacena: usuarios, web, plugins etc.
 
-<p align="center">
 htdocs: Este directorio es donde guardamos todos los archivos y sitios que hagamos utilizar PHP en wordpress.
-</p>
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP24.PNG">
