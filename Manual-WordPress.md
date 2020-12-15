@@ -1,8 +1,6 @@
 <H1 align="center"> Manual Wordpress Local </H1>
 
-<p align="center">
-<H3> Requerimientos necesarios para tener el XAMPP </H3>
-</p>
+<H3> 1. Requerimientos necesarios para tener el XAMPP </H3>
 
 * Requerimientos del SoftWare
 
@@ -10,9 +8,7 @@
    *  PHP 5.2.2
    *  phpMyAdmin 2.10.1
  
-<p align="center">
-<H3> Lenguaje Oficiales </H3>
-</p>
+<H3> 2. Lenguaje Oficiales </H3>
 
 * XAMPP
   * Inglés
@@ -24,9 +20,7 @@
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP21.PNG">
 </p>
 
-<p align="center">
-<H3> Versiones </H3>
-</p>
+<H3> 3. Versiones </H3>
 
 * PHP 7.4.13
 * Apache 2.4.46
@@ -36,9 +30,9 @@
 * libxml 2.9.10
 * FreeType 2.9.1
 
-<p align="center">
-<H3> Manual </H3>
-</p>
+<H2 align="center">
+4. Manual
+</H2>
 
 <p align="center">
 Tienes que ir a la página de apachefriend para descargar el instalador de XAMPP
@@ -153,3 +147,41 @@ Cuando tengas la contraseña y el usuario, ya puedes iniciar sesión.
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP16.PNG">
 </p>
+
+<H2 align="center>
+5. Glossario
+</H2>
+
+<p align="center">
+Back end: es la pagina donde modificas la pagina, añadir plugins etc. 
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP22.PNG">
+</p>
+
+<p align="center">
+Front end: Es la página que ven los usuarios al entrar en la página web.
+</p>
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP23.PNG">
+</p>
+
+Base de Datos de una aplicación: Esto es donde se almacena todo lo de aplicación (Usuarios, archivos, etc). En caso de WordPress almacena: usuarios, web, plugins etc.
+
+htdocs: Este directorio es donde guardamos todos los archivos y sitios que hagamos utilizar PHP en wordpress.
+
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP24.PNG">
+</p>
+
+PHP: Es un lenguaje de programación de uso general que se adapta especialmente al desarrollo web.
+
+phpMyAdmin: Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a traves de paginas web.
+
+Role: Es una colección con nombre de tareas que definen las operaciones disponibles en un servidor de informes. es decir proporcionan las reglas que el servidor de informes utiliza para aplicar la seguridad
+
+Web Server: Es un programa informático que procesa una aplicación del lado del servidor realizando conexión entre cliente y el servidor, que el servidor genera una respuesta en cualquier lenguaje del lado del cliente
+
+Widget: es una pequeña aplicación usualmente presentado en archivo o ficheros pequeños que son ejecutados por un motor de widget. Su objetivo es facilitar acceso a funciones frecuentemente usadas y que sea visual.
