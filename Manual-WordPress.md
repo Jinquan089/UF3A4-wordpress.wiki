@@ -148,9 +148,7 @@ Cuando tengas la contraseña y el usuario, ya puedes iniciar sesión.
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP16.PNG">
 </p>
 
-<H2 align="center>
-5. Glossario
-</H2>
+<H2 align="center"> 5. Glossario </H2>
 
 <p align="center">
 Back end: es la pagina donde modificas la pagina, añadir plugins etc. 
@@ -165,12 +163,14 @@ Front end: Es la página que ven los usuarios al entrar en la página web.
 </p>
 
 <p align="center">
-<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP23.PNG">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP23.PNG" width="75%" heigth="75%">
 </p>
 
 Base de Datos de una aplicación: Esto es donde se almacena todo lo de aplicación (Usuarios, archivos, etc). En caso de WordPress almacena: usuarios, web, plugins etc.
 
+<p align="center">
 htdocs: Este directorio es donde guardamos todos los archivos y sitios que hagamos utilizar PHP en wordpress.
+</p>
 
 <p align="center">
 <img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP24.PNG">
@@ -180,8 +180,13 @@ PHP: Es un lenguaje de programación de uso general que se adapta especialmente 
 
 phpMyAdmin: Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a traves de paginas web.
 
+<p align="center">
+<img src="https://github.com/Jinquan089/WordPress-Manual/blob/main/XAMPP25.PNG">
+</p>
+
 Role: Es una colección con nombre de tareas que definen las operaciones disponibles en un servidor de informes. es decir proporcionan las reglas que el servidor de informes utiliza para aplicar la seguridad
 
 Web Server: Es un programa informático que procesa una aplicación del lado del servidor realizando conexión entre cliente y el servidor, que el servidor genera una respuesta en cualquier lenguaje del lado del cliente
 
 Widget: es una pequeña aplicación usualmente presentado en archivo o ficheros pequeños que son ejecutados por un motor de widget. Su objetivo es facilitar acceso a funciones frecuentemente usadas y que sea visual.
+
